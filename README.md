@@ -1,8 +1,8 @@
-# TP3 — Indexing and Search (ED1)
+# Advanced Search Engine
 
 Description
 -----------
-This repository contains the implementation of Practical Assignment 3 for the Data Structures course (ED1). The program builds data structures (hash tables and linked lists) for indexing and performs searches over a set of documents, handling stopwords and producing ranked results.
+This repository contains the implementation of Practical Assignment 3 for the Data Structures course. The program builds data structures (hash tables and linked lists) for indexing and performs searches over a set of documents, handling stopwords and producing ranked results.
 
 Key features
 ------------
